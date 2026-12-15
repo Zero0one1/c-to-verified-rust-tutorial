@@ -1,0 +1,4 @@
+# Only the dependency manifests are needed to build the image.
+*
+!exercises/*/part2/Cargo.toml
+!exercises/*/part2/Cargo.lock

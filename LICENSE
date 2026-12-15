@@ -1,0 +1,86 @@
+Safe, Then Secure: C to Verified Rust
+
+Published at https://edu.kisp-lab.org/safe-then-secure/
+
+Created by Ruishi Li <liruishi@u.nus.edu>. Derived from research by Ruishi Li,
+Tianyu Li, Bo Wang, Umang Mathur and Prateek Saxena.
+
+Copyright (c) 2026 Ruishi Li, Tianyu Li, Bo Wang, Umang Mathur,
+and Prateek Saxena. All rights reserved except as licensed below.
+
+This distribution contains both programs and written teaching material. They
+are licensed separately, so that each gets terms suited to it. Either way,
+reuse requires that the authors above be credited.
+
+
+==============================================================================
+1. SOURCE CODE — MIT License
+==============================================================================
+
+Applies to every program in this distribution: the C models under
+exercises/*/c/, the Rust sources under exercises/*/part1/ and
+exercises/*/part2/, the Python scripts (normal.py, exploit.py), the shell
+scripts, the Dockerfile, and — in the lecturer's copy — the reference
+solutions under solutions/ and the tooling under tools/.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+==============================================================================
+2. WRITTEN MATERIAL — Creative Commons Attribution 4.0 International
+==============================================================================
+
+Applies to the tutorial text, figures and diagrams: the published pages at the
+URL above, README.md, and — in the lecturer's copy — the Markdown sources under
+src/ and the notes in README.md and RELEASING.md.
+
+You are free to share and adapt this material, for any purpose including
+teaching and commercial use, provided you give appropriate credit, link to the
+license, and indicate whether you made changes. The full terms are at:
+
+    https://creativecommons.org/licenses/by/4.0/
+
+A credit line that satisfies the attribution requirement:
+
+    "Safe, Then Secure: C to Verified Rust" by Ruishi Li, derived from research
+    by Ruishi Li, Tianyu Li, Bo Wang, Umang Mathur and Prateek Saxena. Used
+    under CC BY 4.0.
+
+Lecturers: adapting these pages into your own slides, handouts or assignment
+sheets is exactly what this license is for. Keep the credit line and you are
+within it.
+
+
+==============================================================================
+3. PROVENANCE
+==============================================================================
+
+The two exercises are modelled on published vulnerabilities — CVE-2014-0160 in
+OpenSSL and CVE-2016-4658 in libxml2 — but contain no code from either
+project. The C under exercises/*/c/ was written for this tutorial as a small
+self-contained reduction that keeps the shape of the original defect and
+nothing else. Both vulnerabilities and their upstream fixes are long public.
+
+Verus and vstd, which the container installs at build time, are the work of
+the Verus project and carry their own licenses (MIT and Apache-2.0):
+
+    https://github.com/verus-lang/verus
+
+The container's base image, Rust toolchain and Debian packages likewise remain
+under their own licenses. Nothing in this distribution relicenses them.

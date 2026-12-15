@@ -1,0 +1,21 @@
+[package]
+name = "server"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "server"
+path = "src/server.rs"
+
+[dependencies]
+vstd = "=0.0.0-2026-05-31-0205"
+
+[lints.rust]
+unexpected_cfgs = { level = "allow", check-cfg = [
+  'cfg(verus_keep_ghost)','cfg(verus_verify_core)','cfg(verus_keep_ghost_body)','cfg(verus_only)',
+] }
+
+[workspace]
+
+[package.metadata.verus]
+verify = true
