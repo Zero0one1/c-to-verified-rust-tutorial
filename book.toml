@@ -1,0 +1,16 @@
+[book]
+title = "Safe, Then Secure: C to Verified Rust"
+description = "Safe Rust removes C's memory bugs. The translation can still leak what the C program leaked. Two exercises on why that happens, and a machine-checked proof that closes the gap."
+authors = ["Ruishi Li"]
+language = "en"
+src = "src"
+
+[output.html]
+default-theme = "rust"
+
+# No "Run" buttons. They post the snippet to play.rust-lang.org, which the
+# container has no network for -- and most snippets here would fail there
+# anyway: the Verus ones are not plain Rust, and two on the first page are
+# deliberately broken.
+[output.html.playground]
+runnable = false

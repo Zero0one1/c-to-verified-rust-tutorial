@@ -34,3 +34,23 @@ Terms of reuse are in `LICENSE`: the text is CC BY 4.0 and the code is MIT, so
 you may keep, adapt and republish either with credit.
 
 Questions, problems or suggestions: Ruishi Li <liruishi@u.nus.edu>.
+
+---
+
+## What is in this repository
+
+| | |
+|---|---|
+| `exercises/` | the two exercises, as above |
+| `src/`, `book.toml` | the tutorial's pages, in Markdown |
+| `Dockerfile` | the environment the exercises run in |
+
+The pages published at <https://edu.kisp-lab.org/safe-then-secure/> are built from `src/` with
+[mdBook](https://rust-lang.github.io/mdBook/):
+
+    mdbook build        # writes book/
+    mdbook serve        # or read them at localhost:3000
+
+The text is CC BY 4.0 and the code is MIT, so adapting any of it into your own
+slides, handouts or assignment sheets is within the licence; `LICENSE` has a
+credit line you can copy. Reference solutions are not in this repository.
