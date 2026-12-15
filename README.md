@@ -1,9 +1,22 @@
-# Safe, Then Secure — the exercises
+# C to Verified Rust
 
-Two hands-on exercises from the tutorial
-*Safe, Then Secure: C to Verified Rust*, published at
-<https://edu.kisp-lab.org/safe-then-secure/>. Each is a C program with a real
-vulnerability, its translation into safe Rust, and the proof that closes it.
+Exercises from the tutorial *Safe, Then Secure: C to Verified Rust*, published
+at <https://edu.kisp-lab.org/safe-then-secure/>.
+
+Safe Rust rules out the memory errors C permits. It does not rule out the
+vulnerability: a faithful translation of vulnerable C can be memory-safe and
+still disclose the same data to the same attack. Verus closes what is left — a
+specification states what must never happen, and the proof is machine-checked.
+
+Each exercise follows that chain once, on a real CVE:
+
+| | |
+|---|---|
+| `ex1-heartbleed` | CVE-2014-0160: a read past the bytes actually received, out of a buffer reused between requests |
+| `ex2-libxml2` | CVE-2016-4658: a pool slot given to a new owner while an earlier reference still names it |
+
+Part 1 is the translation that is safe and still exploitable. Part 2 is the
+specification and the proof that rule the exploit out.
 
 Read the tutorial first; these exercises assume it. Then:
 
@@ -45,12 +58,12 @@ Questions, problems or suggestions: Ruishi Li <liruishi@u.nus.edu>.
 | `src/`, `book.toml` | the tutorial's pages, in Markdown |
 | `Dockerfile` | the environment the exercises run in |
 
-The pages published at <https://edu.kisp-lab.org/safe-then-secure/> are built from `src/` with
+The published pages are built from `src/` with
 [mdBook](https://rust-lang.github.io/mdBook/):
 
     mdbook build        # writes book/
     mdbook serve        # or read them at localhost:3000
 
-The text is CC BY 4.0 and the code is MIT, so adapting any of it into your own
-slides, handouts or assignment sheets is within the licence; `LICENSE` has a
-credit line you can copy. Reference solutions are not in this repository.
+Adapting them into your own slides, handouts or assignment sheets is within the
+licence above; `LICENSE` has a credit line you can copy. Reference solutions
+are not in this repository.
