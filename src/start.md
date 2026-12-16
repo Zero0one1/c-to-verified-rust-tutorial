@@ -106,16 +106,21 @@ Whatever you cannot answer is what to go back and understand.
 
 <img src="img/instructor.jpg" alt="Ruishi Li" width="124" style="border-radius:50%;float:left;margin:0.2em 1.2em 0.6em 0">
 
-**Ruishi Li** is a researcher at the National University of Singapore, School of
-Computing, working on software security and program verification. This tutorial
-comes out of joint research with Tianyu Li, Bo Wang, Umang Mathur and Prateek
-Saxena on what survives when C is translated to safe Rust. The coalescing
-patterns on these pages, and the verified translations behind both exercises,
-are derived from that work.
+**[Ruishi Li](https://zero0one1.github.io/)** is a researcher at the National
+University of Singapore, School of Computing, working on software security and
+program verification. This tutorial comes out of joint research with Tianyu Li,
+Bo Wang, Umang Mathur and Prateek Saxena on what survives when C is translated
+to safe Rust. The coalescing patterns on these pages, and the verified
+translations behind both exercises, are derived from that work.
 
 Questions, problems or suggestions about this tutorial are welcome at
 <liruishi@u.nus.edu>. This tutorial is part of the education artifact at
 <https://edu.kisp-lab.org/home/>.
+
+**Lecturers:** these pages and both exercises are on GitHub, at
+<https://github.com/Zero0one1/c-to-verified-rust-tutorial>. You are welcome to
+use them in your own teaching and to adapt them; [`LICENSE`](LICENSE.txt) states
+the terms and has a credit line you can copy.
 
 <div style="clear:both"></div>
 
