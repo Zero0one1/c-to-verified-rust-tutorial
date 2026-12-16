@@ -1,7 +1,7 @@
 # C to Verified Rust
 
-Exercises from the tutorial *Safe, Then Secure: C to Verified Rust*, published
-at <https://edu.kisp-lab.org/safe-then-secure/>.
+The exercises from the tutorial at
+<https://edu.kisp-lab.org/c-to-verified-rust/>.
 
 Safe Rust rules out the memory errors C permits. It does not rule out the
 vulnerability: a faithful translation of vulnerable C can be memory-safe and
@@ -23,11 +23,11 @@ Read the tutorial first; these exercises assume it. Then:
 1. **Build the environment.** You need Docker, and network access once. In this
    folder:
 
-       docker build -t safe-then-secure .
+       docker build -t c-to-verified-rust .
 
 2. **Work in it.** This folder's `exercises/` appears inside as `/work`:
 
-       docker run --rm -it -v "$PWD/exercises:/work" safe-then-secure
+       docker run --rm -it -v "$PWD/exercises:/work" c-to-verified-rust
 
    Edit the files with your own editor out here; run the checks in there.
 

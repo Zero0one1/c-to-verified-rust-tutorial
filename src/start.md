@@ -55,15 +55,15 @@ you write the vulnerability yourself, then watch an exploit script read a secret
 out of your own program.
 
 **1. Get the files.** [Download `exercises.zip`](exercises.zip) and unzip it.
-It expands into a single `safe-then-secure/` folder, which can sit anywhere on
-your machine.
+It expands into a single `c-to-verified-rust/` folder, which can sit anywhere
+on your machine.
 
 **2. Build the environment.** You need Docker. You do not need Rust or Verus on
 your own machine. In the folder you just unzipped:
 
 ```bash
-docker build -t safe-then-secure .                         # once; needs network
-docker run --rm -it -v "$PWD/exercises:/work" safe-then-secure
+docker build -t c-to-verified-rust .                       # once; needs network
+docker run --rm -it -v "$PWD/exercises:/work" c-to-verified-rust
 ```
 
 The second command opens a shell in `/work`, which is the `exercises/` folder on

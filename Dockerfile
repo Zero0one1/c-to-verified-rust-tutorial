@@ -1,5 +1,5 @@
-# Tutorial environment: "Safe, Then Secure: C to Verified Rust" — insecure
-# safe-Rust translations of C, and Verus proofs that rule the harm out.
+# Tutorial environment: "C to Verified Rust" — insecure safe-Rust translations
+# of C, and Verus proofs that rule the harm out.
 #
 # This image holds ONLY the tools: gcc and Python (the C program and the exploit
 # scripts), Rust, and Verus, at the exact versions the exercises were tested
@@ -7,10 +7,10 @@
 # own editor on the host and run the checks in the container.
 #
 # Build (from this directory; a few minutes, needs network once):
-#     docker build -t safe-then-secure .
+#     docker build -t c-to-verified-rust .
 #
 # Work on the exercises:
-#     docker run --rm -it -v "$PWD/exercises:/work" safe-then-secure
+#     docker run --rm -it -v "$PWD/exercises:/work" c-to-verified-rust
 #     # then, inside:  cd ex1-heartbleed && ./check.sh part1
 #
 # Base: the official Rust image (Docker Official Image). rust 1.95 is the

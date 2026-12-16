@@ -1,6 +1,6 @@
-Safe, Then Secure: C to Verified Rust
+C to Verified Rust
 
-Published at https://edu.kisp-lab.org/safe-then-secure/
+Published at https://edu.kisp-lab.org/c-to-verified-rust/
 
 Created by Ruishi Li <liruishi@u.nus.edu>. Derived from research by Ruishi Li,
 Tianyu Li, Bo Wang, Umang Mathur and Prateek Saxena.
@@ -58,9 +58,9 @@ license, and indicate whether you made changes. The full terms are at:
 
 A credit line that satisfies the attribution requirement:
 
-    "Safe, Then Secure: C to Verified Rust" by Ruishi Li, derived from research
-    by Ruishi Li, Tianyu Li, Bo Wang, Umang Mathur and Prateek Saxena. Used
-    under CC BY 4.0.
+    "C to Verified Rust" by Ruishi Li, derived from research by Ruishi Li,
+    Tianyu Li, Bo Wang, Umang Mathur and Prateek Saxena. Used under
+    CC BY 4.0.
 
 Lecturers: adapting these pages into your own slides, handouts or assignment
 sheets is exactly what this license is for. Keep the credit line and you are

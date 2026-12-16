@@ -1,6 +1,6 @@
 [book]
-title = "Safe, Then Secure: C to Verified Rust"
-description = "Safe Rust removes C's memory bugs. The translation can still leak what the C program leaked. Two exercises on why that happens, and a machine-checked proof that closes the gap."
+title = "C to Verified Rust"
+description = "Safe, then secure: safe Rust removes C's memory bugs, but the translation can still leak what the C program leaked. Two exercises on why that happens, and a machine-checked proof that closes the gap."
 authors = ["Ruishi Li"]
 language = "en"
 src = "src"
